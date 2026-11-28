@@ -1,4 +1,4 @@
-FROM alpine/java:21-jdk
+FROM eclipse-temurin:25-jre-noble
 RUN mkdir /opt/app
 ENV SPRING_PROFILE=prod
 ARG VERSION
